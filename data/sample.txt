@@ -1,0 +1,1 @@
+TASKPILOT AI is a starter project for an AI agent and automation system. It demonstrates tool selection, safe local file reading, calculator execution, and execution history.
